@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+        <title>Trafford Data Lab</title>
+        <description>Updates made to the Trafford Data Lab website and outputs.</description>
+        <link>https://www.trafforddatalab.io</link>
+        <image>
+            <link>https://www.trafforddatalab.io</link>
+            <title>Trafford Data Lab</title>
+            <url>https://www.trafforddatalab.io/assets/logo/trafforddatalab_logo.png</url>
+            <height>31</height>
+            <width>93</width>
+        </image>
+        <language>en-gb</language>
+        <item>
+            <title>New charticle: National Digital Exclusion Risk Index</title>
+            <description>Digital exclusion is recognised as a key driver of health inequalities. This charticle visualises Trafford LSOAs' Digital Exclusion Risk Index (DERI) decile ranking when compared to all LSOAs in England.</description>
+            <category>Charticles</category>
+            <guid isPermaLink="true">https://www.trafforddatalab.io/charticles/2026-11-25-digital-exclusion-dera/</guid>
+            <pubDate>Wed, 25 Sep 2026 12:00:00 GMT</pubDate>
+        </item>
+    </channel>
+</rss>
