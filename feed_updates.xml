@@ -18,14 +18,14 @@
             <category>Charticles</category>
             <guid isPermaLink="true">https://www.trafforddatalab.io/charticles/2026-11-25-digital-exclusion-dera/</guid>
             <link>https://www.trafforddatalab.io/charticles/2026-11-25-digital-exclusion-dera/</link>
-            <pubDate>Wed, 25 Sep 2026 10:38:00 GMT</pubDate>
+            <pubDate>Wed, 25 Nov 2026 10:38:00 GMT</pubDate>
         </item>
         <item>
             <title>Trafford Neighbourhoods GeoJSON</title>
             <description><![CDATA[Following the decision to refer to Trafford's Localities as Neighbourhoods, new GeoJSON files have been created. These are duplicates of the Localities files, in order to preserve links in current outputs whilst we change over to using the new name and files. They are available as both polygons and polylines (referenced with overlay in the filename) in full, generalised and super-generalised resolutions from our <a href="https://github.com/traffordDataLab/spatial_data/tree/master/council_defined/2026">spatial_data GitHub repository<a>.]]></description>
             <category>Spatial</category>
-            <guid>tag:www.trafforddatalab.io,2026-09-27:Trafford-Neighbourhoods-GeoJSON</guid>
-            <pubDate>Fri, 27 Sep 2026 19:34:00 GMT</pubDate>
+            <guid>tag:www.trafforddatalab.io,2026-11-27:Trafford-Neighbourhoods-GeoJSON</guid>
+            <pubDate>Fri, 27 Nov 2026 19:34:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
